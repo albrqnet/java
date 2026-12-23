@@ -306,7 +306,7 @@ const specialUsers = [
   },
   {
     name: "SShbltas",
-    deco: "شِبلَ",
+    deco: "ريـًـم الغـلا",
     cls: "Shbltas",
     icon: "https://i.postimg.cc/QNPKH3Zc/170837885576231.gif"
   }
