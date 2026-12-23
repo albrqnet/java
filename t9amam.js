@@ -1,9 +1,6 @@
-/* =========================================
-   1) تنسيقات وإطارات العضويات الخاصة (#users)
-   ========================================= */
 
 $("style").last().append(`
-  /* --- Shbltas (شِبلَ) --- */
+
   #users .uzr.Shbltas {
     box-shadow: inset 0 0 0 rgb(0 0 0 / .08), 0 0 2px #00a07f;
     margin-bottom: 3px !important;
@@ -75,7 +72,7 @@ $("style").last().append(`
     margin-left: -47px;
   }
 
-  /* --- shrrarh (شَراره) --- */
+
   #users .uzr.shrrarh {
     box-shadow: inset 0 0 0 rgb(0 0 0 / .08), 0 0 3px #000;
     margin-bottom: 3px !important;
@@ -145,7 +142,7 @@ $("style").last().append(`
     margin-left: 28px;
   }
 
-  /* --- mera (Meera) --- */
+
   #users .uzr.mera {
     box-shadow: inset 0 0 0 rgb(0 0 0 / .08), 0 0 3px #000;
     margin-bottom: 3px !important;
@@ -215,7 +212,7 @@ $("style").last().append(`
     margin-left: 8px;
   }
 
-  /* --- Shbl (شَبل اليَمنّ) --- */
+
   #users .uzr.Shbl {
     box-shadow: inset 0 0 0 rgb(0 0 0 / .08), 0 0 2px #000;
     margin-bottom: 3px !important;
@@ -330,9 +327,7 @@ setInterval(() => {
 }, 6000);
 
 
-/* =========================================
-   2) لوحة تغيير الألوان
-   ========================================= */
+
 
 $(`<style>
   #color-picker-icon {
@@ -564,9 +559,6 @@ $("#color-picker-panel .custom-color div").on("click", function () {
 });
 
 
-/* =========================================
-   3) رسالة الترحيب والقطرات المتساقطة
-   ========================================= */
 
 $("style").last().append(`
   #welcome-message {
