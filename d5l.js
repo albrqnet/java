@@ -6,7 +6,7 @@ const _mad24znz2 = [
   },
   {
     name: 'َQlop | شَراره',
-    icon: 'https://i.postimg.cc/Twm21p8y/image.gif'
+    icon: ''
    }
 ];
 
