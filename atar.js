@@ -283,7 +283,7 @@ $("style").last().append(`
     cursor: pointer;
     margin-left: -47px;
   }
-`);
+
 
 const specialUsers = [
   {
@@ -365,7 +365,7 @@ const specialUsers = [
     cursor: pointer;
     margin-left: -47px;
   }
-`);
+
 
 const specialUsers = [
   {
