@@ -219,7 +219,7 @@ $("style").last().append(`
     margin-top: 2px !important;
     border-radius: 0;
     border: 1px solid #fff;
-    background-image: url(https://i.postimg.cc/1t7sPRGm/167839985552941.png);
+    background-image: url(https://i.postimg.cc/N0DvQG6M/Gemini-Generated-Image-f4f549ef6cb73f89.jpg);
     background-size: 100%;
   }
   #users .uzr.Shbl img.co {
@@ -366,7 +366,8 @@ const specialUsers = [
   },
   {
 
-    
+const specialUsers = [
+  {
     name: "Sshbl",
     deco: "شيخً الجنّ",
     cls: "Shbl",
