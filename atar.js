@@ -372,7 +372,7 @@ const specialUsers = [
     name: "tac",
     deco: "tacًٌ",
     cls: "tac",
-    icon: "https://i.postimg.cc/W3vXRkSQ/171571547944381.gif"
+    icon: "https://i.postimg.cc/j2kHjwQ7/175607860400631.gif"
   },
   {
 
