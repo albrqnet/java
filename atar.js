@@ -219,7 +219,7 @@ $("style").last().append(`
     margin-top: 2px !important;
     border-radius: 0;
     border: 1px solid #fff;
-    background-image: url(https://i.postimg.cc/1t7sPRGm/167839985552941.png);
+    background-image: url(https://i.postimg.cc/N0DvQG6M/Gemini-Generated-Image-f4f549ef6cb73f89.jpg);
     background-size: 100%;
   }
   #users .uzr.Shbl img.co {
@@ -292,7 +292,100 @@ const specialUsers = [
     cls: "Shbl",
     icon: "https://i.postimg.cc/k5X5dp0T/atar-asd.gif"
   },
+  {  
+
+
+#users .uzr.tac {
+    box-shadow: inset 0 0 0 rgb(0 0 0 / .08), 0 0 2px #000;
+    margin-bottom: 3px !important;
+    margin-top: 2px !important;
+    border-radius: 0;
+    border: 1px solid #fff;
+    background-image: url(https://i.postimg.cc/5yj7dbg0/Gemini-Generated-Image-e6287c6960bf1cf3.jpg);
+    background-size: 100%;
+  }
+  #users .uzr.tac img.co {
+    width: 1px !important;
+    height: 1px !important;
+    margin-right: 1px;
+  }
+  #users .uzr.tac span.uhash {
+    -webkit-text-fill-color: #fff0;
+    width: 1px !important;
+    height: 1px !important;
+    margin-right: 1px;
+  }
+  #users .uzr.tac img.u-ico {
+    margin-left: 9px;
+  }
+  #users .uzr.tac img.ustat {
+    width: 54px !important;
+    border-radius: 0 50px 50px 50px !important;
+    height: 52px !important;
+    margin-top: 5px !important;
+    min-height: 0% !important;
+    margin-left: 14px;
+    z-index: 0 !important;
+    display: none;
+  }
+  #users .uzr.tac .fitimg.u-pic {
+    border-radius: 100px !important;
+    margin-top: 6px !important;
+    height: 52px !important;
+    margin-left: 14px !important;
+    z-index: 0 !important;
+    margin-bottom: 8px !important;
+    padding: 28px !important;
+    border: 1px solid #2e2e2e;
+    box-shadow: 0 0 0 #000000, inset 0 0 4px #000000, 0 0 0 0 #000;
+    filter: hue-rotate(360deg);
+  }
+  #users .uzr.tac .u-msg {
+    -webkit-background-clip: text;
+    font-size: 93% !important;
+    -webkit-text-fill-color: #0000;
+    background-image: url(https://i.postimg.cc/W3vXRkSQ/171571547944381.gif);
+    padding: 0px !important;
+    margin-bottom: 7px !important;
+    margin-left: 2px;
+    background-size: cover;
+    margin-top: 7px !important;
+  }
+  #users .uzr.tac .d-flex.fl {
+    padding-right: 0px !important;
+  }
+  #users .uzr.tac .u-topic {
+    -webkit-text-fill-color: #fff0;
+    margin-left: 5px;
+  }
+  #users .uzr.tac .itarr_Stac {
+    width: 92px;
+    height: 92px;
+    margin-top: -45px;
+    cursor: pointer;
+    margin-left: -47px;
+  }
+`);
+
+const specialUsers = [
   {
+    name: "tac",
+    deco: "tacًٌ",
+    cls: "tac",
+    icon: "https://i.postimg.cc/W3vXRkSQ/171571547944381.gif"
+  },
+  {
+
+const specialUsers = [
+  {
+    name: "Sshbl",
+    deco: "شيخً الجنّ",
+    cls: "Shbl",
+    icon: "https://i.postimg.cc/k5X5dp0T/atar-asd.gif"
+  },
+  {
+
+
     name: "mera",
     deco: "َMeera",
     cls: "mera",
