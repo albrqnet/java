@@ -10,6 +10,8 @@ var THEMES = {
   grbih:  { img: 'https://i.postimg.cc/NFjm8jgn/1nh-Bx-Gntx-1.jpg', size: '100%', bubble: '#0000009e', shadow: false, pm: '#0024539c', hmsgClear: false, hmsgColor: '#000' },
   blcon:  { img: 'https://i.postimg.cc/6p72pY7V/Result-0d31c91fbc634774ae62se336ce7689d1.jpg', size: '100%', bubble: '#000000bf', shadow: true, pm: '#0000', hmsgClear: true },
   hboo:   { img: 'https://i.postimg.cc/tC6GR6q2/Whats-App-Image-2026-05-24-at-11-27-34-PM.jpg', size: '100%', bubble: '#0000009e', shadow: false, pm: '#310a459c', hmsgClear: false },
+  ro2:   { img: 'https://i.postimg.cc/W3C1Kc0L/9Wkx-JLBIgvbim36jre-ZC.jpg', size: '100%', bubble: '#0000009e', shadow: false, pm: '#310a459c', hmsgClear: false },
+
   famos:  { img: 'https://i.postimg.cc/YSYv10zx/khlfyt-rwm-famwsl.jpg', size: '100%', bubble: '#000000a3', shadow: true, pm: '#0000', hmsgClear: true },
   dddddd: { img: 'https://i.postimg.cc/L4Nnkrjp/Whats-App-Image-2026-05-24-at-1-24ds.jpg', size: '100%', bubble: '#000000a3', shadow: true, pm: '#0000', hmsgClear: true },
   melaco: { img: 'https://i.postimg.cc/VLv5KDFQ/Whats-App-Image-2026-05-23-at-11-39.jpg', size: '100%', bubble: '#000000a3', shadow: true, pm: '#0000', hmsgClear: true }
