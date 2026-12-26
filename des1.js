@@ -365,17 +365,12 @@ const specialUsers = [
     icon: "https://i.postimg.cc/j2kHjwQ7/175607860400631.gif"
   },
   {
-
-const specialUsers = [
-  {
     name: "Sshbl",
     deco: "شيخً الجنّ",
     cls: "Shbl",
     icon: "https://i.postimg.cc/k5X5dp0T/atar-asd.gif"
   },
   {
-
-
     name: "mera",
     deco: "َMeera",
     cls: "mera",
