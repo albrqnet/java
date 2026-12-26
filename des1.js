@@ -360,7 +360,7 @@ $("style").last().append(`
 const specialUsers = [
   {
     name: "Stac",
-    deco: "ًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًٌٌٌٌٌٌٌٌٌٌٌٌٌٍَُُُْْْْْْْْْْٰٰٰٰٰٰٰٰٰٰٰٰٓ",
+    deco: "tacً",
     cls: "tac",
     icon: "https://i.postimg.cc/j2kHjwQ7/175607860400631.gif"
   },
