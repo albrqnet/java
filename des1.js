@@ -57,8 +57,7 @@ $("style").last().append(`
     background-size: cover;
     margin-top: 7px !important;
   }
-  #users .uzr.Shbltas .d-flex.fl {
-    padding-right: 0px !important;
+  #users .uzr.Shbltas 
   }
   #users .uzr.Shbltas .u-topic {
     -webkit-text-fill-color: #fff0;
@@ -121,12 +120,15 @@ $("style").last().append(`
     margin-top: 2.9px !important;
   }
   #users .uzr.shrrarh .u-msg {
-    margin-left: 8px;
-    margin-top: 2px !important;
-    -webkit-background-clip: text;
+   -webkit-background-clip: text;
+    font-size: 93% !important;
     -webkit-text-fill-color: #0000;
+    background-image: url(https://i.postimg.cc/W3vXRkSQ/171571547944381.gif);
     padding: 0px !important;
-    font-size: 89% !important;
+    margin-bottom: 7px !important;
+    margin-left: 2px;
+    background-size: cover;
+    margin-top: 7px !important;
   }
   #users .uzr.shrrarh .d-flex.fl {
     padding-right: 0px !important;
@@ -136,10 +138,12 @@ $("style").last().append(`
     -webkit-text-fill-color: #0000;
   }
   #users .uzr.shrrarh .itarr_shrrarh {
-    width: 0;
-    margin-top: 28px;
+    width: 92px;
+    height: 92px;
+    margin-top: -45px;
     cursor: pointer;
-    margin-left: 28px;
+    margin-left: -47px;
+
   }
 
 
@@ -261,7 +265,7 @@ $("style").last().append(`
   #users .uzr.Shbl .u-msg {
     -webkit-background-clip: text;
     font-size: 93% !important;
-    -webkit-text-fill-color: #0000;
+    -webkit-text-fill-color: #A10000;
     background-image: url(https://i.postimg.cc/W3vXRkSQ/171571547944381.gif);
     padding: 0px !important;
     margin-bottom: 7px !important;
@@ -377,10 +381,10 @@ const specialUsers = [
     icon: "https://i.postimg.cc/13DqkYTh/168141949862121.png"
   },
   {
-    name: "shrrarh",
+    name: "Sshrrarh",
     deco: "َQlop | شَراره",
     cls: "shrrarh",
-    icon: "https://i.postimg.cc/13DqkYTh/168141949862121.png"
+    icon: "https://i.postimg.cc/j2kHjwQ7/175607860400631.gif"
   },
   {
     name: "SShbltas",
