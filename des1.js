@@ -138,11 +138,11 @@ $("style").last().append(`
     -webkit-text-fill-color: #0000;
   }
   #users .uzr.shrrarh .itarr_Sshrrarh {
-    width: 92px;
-    height: 92px;
-    margin-top: -45px;
+    width: 85px;
+    height: 85px;
+    margin-top: -19px;
     cursor: pointer;
-    margin-left: -47px;
+    margin-left: -18px;
 
   }
 
