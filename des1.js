@@ -146,7 +146,75 @@ $("style").last().append(`
 
   }
 
+  #users .uzr.ahkh {
+    box-shadow: inset 0 0 0 rgba(0, 0, 0, .08), 0 0 3px #000;
+  margin-bottom: 3px !important;
+  margin-top: 2px !important;
+  border-radius: 0 10px 0 10px;
+  border: 1px solid #fff;
+  background-image: url(https://i.postimg.cc/zBkdL6H7/Gemini-Generated-Image-616ea2f563530a60.jpg);
+  background-size: 100%;
+}
 
+  #users .uzr.ahkh img.co  {
+  margin-left: 5px;
+}
+
+  #users .uzr.ahkh span.uhash {
+    -webkit-text-fill-color: #fff0;
+    width: 0px !important;
+    height: 0px !important;
+    margin-right: 1px;
+  }
+  #users .uzr.ahkh img.u-ico {
+    margin-left: 5px;
+  }
+  #users .uzr.ahkh img.ustat {
+  width: 55px !important;
+  border-radius: 100px !important;
+  height: 55px !important;
+  min-height: 0% !important;
+  z-index: 0 !important;
+  margin-left: 1px !important;
+  margin-top: 1.5px !important;
+  transform: rotate(46deg);
+}
+
+  #users .uzr.ahkh .fitimg.u-pic {
+  border: 1.5px solid #fff;
+  margin-left: -54px;
+  height: 52px !important;
+  z-index: 99999 !important;
+  border-radius: 100px;
+  box-shadow: inset 0 0 0 rgba(0, 0, 0, .08), 0 0 3px #000;
+  margin-bottom: 5px !important;
+  margin-top: 2.9px !important;
+}
+
+  #users .uzr.ahkh .u-msg {
+  margin-left: 8px;
+  margin-top: 2px !important;
+  -webkit-text-fill-color: #660610;
+  font-size: 89% !important;
+}
+
+  #users .uzr.ahkh .d-flex.fl {
+    padding-right: 0px !important;
+  }
+  #users .uzr.ahkh .u-topic {
+  margin-left: 5px;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: #0000;
+  background-image: url(https://i.postimg.cc/fyJxwrcW/1722545373831.gif);
+  background-size: cover;
+}
+
+  #users .uzr.ahkh .itarr_Sahkh {
+     width: 23px;
+  margin-top: 28px;
+  cursor: pointer;
+  margin-left: 28px;
+}
   #users .uzr.mera {
     box-shadow: inset 0 0 0 rgb(0 0 0 / .08), 0 0 3px #000;
     margin-bottom: 3px !important;
@@ -170,6 +238,8 @@ $("style").last().append(`
   #users .uzr.mera img.u-ico {
     margin-left: 1px;
   }
+
+
   #users .uzr.mera img.ustat {
     width: 0px !important;
     height: 0px !important;
@@ -385,6 +455,12 @@ const specialUsers = [
     deco: "َQlop | شَراره",
     cls: "shrrarh",
     icon: "https://i.postimg.cc/j2kHjwQ7/175607860400631.gif"
+  },
+  {
+    name: "ahkh",
+    deco: "عاشـَقـة",
+    cls: "ahkh",
+    icon: "https://i.postimg.cc/zBkdL6H7/Gemini-Generated-Image-616ea2f563530a60.jpg"
   },
   {
     name: "SShbltas",
