@@ -209,7 +209,7 @@ $("style").last().append(`
   background-size: cover;
 }
 
-  #users .uzr.ahkh .itarr_Sahkh {
+  #users .uzr.ahkh .itarr_ahkh {
      width: 23px;
   margin-top: 28px;
   cursor: pointer;
