@@ -460,7 +460,7 @@ const specialUsers = [
     name: "ahkh",
     deco: "عاشـَقـة",
     cls: "ahkh",
-    icon: "https://i.postimg.cc/zBkdL6H7/Gemini-Generated-Image-616ea2f563530a60.jpg"
+    icon: "https://i.postimg.cc/13DqkYTh/168141949862121.png"
   },
   {
     name: "SShbltas",
