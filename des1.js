@@ -57,8 +57,6 @@ $("style").last().append(`
     background-size: cover;
     margin-top: 7px !important;
   }
-  #users .uzr.Shbltas 
-  }
   #users .uzr.Shbltas .u-topic {
     -webkit-text-fill-color: #fff0;
     margin-left: 5px;
@@ -143,8 +141,8 @@ $("style").last().append(`
     margin-top: -19px;
     cursor: pointer;
     margin-left: -18px;
-
   }
+
 
   #users .uzr.ahkh {
     box-shadow: inset 0 0 0 rgba(0, 0, 0, .08), 0 0 3px #000;
@@ -473,13 +471,18 @@ const specialUsers = [
 setInterval(() => {
   if (myid != null) {
     specialUsers.forEach(user => {
-      const userElement = $(users).find(".uzr:contains('" + user.deco + "')");
-      if (userElement && !userElement.hasClass(user.cls)) {
-        $(users).find(".uzr:contains('" + user.deco + "')").addClass(user.cls);
-        $(users).find(".uzr." + user.cls + " .fitimg.u-pic").append(
-          `<img class="itarr_${user.name}" title="اطاري" src="${user.icon}">`
-        );
-      }
+      // معالجة كل مستخدم مطابق بشكل مستقل، ومنع إضافة الإطار أكثر من مرة.
+      $(users).find(".uzr:contains('" + user.deco + "')").each(function () {
+        const userElement = $(this);
+        userElement.addClass(user.cls);
+
+        const picture = userElement.find(".fitimg.u-pic");
+        if (picture.length && !picture.find("img.itarr_" + user.name).length) {
+          picture.append(
+            `<img class="itarr_${user.name}" title="اطاري" src="${user.icon}">`
+          );
+        }
+      });
     });
   }
 }, 6000);
@@ -710,8 +713,11 @@ $("#color-picker-panel .custom-color div").on("click", function () {
     $(".bg").css("background-color", selectedColor);
   } else {
     $("#btn-primary-color-picker").val(selectedColor);
-    $(".label-primary, .btn-primary, .bg-primary").css({
-      "background-color": selectedColor
+    shouldApplyColors = true;
+    $(".label-primary, .btn-primary, .bg-primary").each(function () {
+      const originalStyles = $(this).data("original-styles") || $(this).attr("style") || "";
+      $(this).data("original-styles", originalStyles);
+      $(this).attr("style", originalStyles + "; background-color: " + selectedColor + " !important; color: #fff !important;");
     });
   }
 });
@@ -807,41 +813,49 @@ let welcomeShown = false;
 
 $(document).ready(function () {
   const preloadImage = new Image();
-  preloadImage.src = "https://i.postimg.cc/TP7g05Fm/173628778204351.jpg";
 
+  // تسجيل حدث التحميل قبل تعيين الرابط لتفادي فوات الحدث.
   preloadImage.onload = function () {
     const chatContainer = document.querySelector("#d2");
-    if (chatContainer && !welcomeShown) {
-      const welcomeObserver = new MutationObserver(() => {
-        if (!welcomeShown && $("#d2").length) {
-          welcomeShown = true;
-          $("body").append(`
-            <div id="welcome-message">
-              <button class="close-btn">×</button>
-              مرحبًا بكم زوارنا واعضائنا الكرام في موقعنا!<br>
-              نتمنى لكم وقت ممتع وتجربة مفيدة في شات قلوب
-            </div>
-          `);
-          launchGoldenRain();
+    if (!chatContainer || welcomeShown) return;
 
-          const closeBtn = $("#welcome-message .close-btn");
-          closeBtn.on("click", function () {
-            closeMessage();
-          });
+    const showWelcome = () => {
+      if (welcomeShown) return;
+      welcomeShown = true;
+      $("body").append(`
+        <div id="welcome-message">
+          <button class="close-btn">×</button>
+          مرحبًا بكم زوارنا واعضائنا الكرام في موقعنا!<br>
+          نتمنى لكم وقت ممتع وتجربة مفيدة في شات قلوب
+        </div>
+      `);
+      launchGoldenRain();
 
-          setTimeout(closeMessage, 8000);
-          welcomeObserver.disconnect();
-        }
-      });
+      $("#welcome-message .close-btn").on("click", closeMessage);
+      setTimeout(closeMessage, 8000);
+    };
 
-      welcomeObserver.observe(chatContainer, {
-        childList: true,
-        subtree: true
-      });
+    // إذا كان محتوى المحادثة موجوداً بالفعل، لا ننتظر حدوث تغيير جديد.
+    if (chatContainer.childNodes.length > 0) {
+      showWelcome();
+      return;
     }
-  };
-});
 
+    const welcomeObserver = new MutationObserver(() => {
+      if (chatContainer.childNodes.length > 0) {
+        welcomeObserver.disconnect();
+        showWelcome();
+      }
+    });
+
+    welcomeObserver.observe(chatContainer, {
+      childList: true,
+      subtree: true
+    });
+  };
+
+  preloadImage.src = "https://i.postimg.cc/TP7g05Fm/173628778204351.jpg";
+});
 function launchGoldenRain() {
   for (let i = 0; i < 50; i++) {
     setTimeout(() => {
@@ -858,6 +872,8 @@ function launchGoldenRain() {
 }
 
 function closeMessage() {
+  if (!$("#welcome-message").length) return;
+
   $("#welcome-message").css({
     animation: "welcomeFadeOut 0.5s forwards"
   });
