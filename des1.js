@@ -1,4 +1,3 @@
-
 $("style").last().append(`
 
   #users .uzr.Shbltas {
@@ -142,6 +141,7 @@ $("style").last().append(`
     margin-top: -19px;
     cursor: pointer;
     margin-left: -18px;
+
   }
 
   #users .uzr.ahkh {
@@ -284,7 +284,85 @@ $("style").last().append(`
     margin-left: 8px;
   }
 
+      #users .uzr.SMT {
+ box-shadow: inset 0 0 0 rgba(0, 0, 0, .08), 0 0 1px #000;
+  margin-bottom: 3px !important;
+  margin-top: 2px !important;
+  border-radius: 0;
+  border: 1px solid #fff;
+  background-image: url(https://i.postimg.cc/9cXrWhJt/chat.jpg);
+  background-size: 100%;
+}
+  #users .uzr.SMT img.co {
+  width: 1px !important;
+  height: 1px !important;
+  margin-right: 1px;
+}
 
+  #users .uzr.SMT span.uhash {
+  -webkit-text-fill-color: transparent;
+  width: 1px !important;
+  height: 1px !important;
+  margin-right: 1px;
+}
+
+  #users .uzr.SMT img.u-ico {
+  margin-left: 5px;
+}
+
+  #users .uzr.SMT img.ustat {
+  width: 0 !important;
+  border-radius: 0 0 5px 5px !important;
+  height: 0 !important;
+  min-height: 0% !important;
+  z-index: 0 !important;
+  margin-left: 0 !important;
+  margin-top: 0 !important;
+  border: 0.05px solid #fff;
+  box-shadow: inset 0 0 0 rgba(0, 0, 0, .08), 0 0 2px #000;
+}
+
+  #users .uzr.SMT .fitimg.u-pic {
+  border-radius: 100px !important;
+  margin-top: 3px;
+  height: 52px !important;
+  margin-left: 8px !important;
+  z-index: 0 !important;
+  margin-bottom: 12px !important;
+  padding: 26px !important;
+  border: 1px solid #fff;
+  box-shadow: 0 0 3px rgb(0 0 0), inset 0 0 4px rgb(0 0 0), 0 0 0 #000;
+  filter: hue-rotate(360deg);
+}
+
+  #users .uzr.SMT .u-msg {
+    -webkit-background-clip: text;
+    font-size: 93% !important;
+    -webkit-text-fill-color: #A10000;
+    background-image: url(https://i.postimg.cc/W3vXRkSQ/171571547944381.gif);
+    padding: 0px !important;
+    margin-bottom: 7px !important;
+    margin-left: 2px;
+    background-size: cover;
+    margin-top: 7px !important;
+  }
+  #users .uzr.SMT .d-flex.fl {
+  padding-right: 0 !important;
+}
+
+  #users .uzr.SMT .u-topic {
+  -webkit-text-fill-color: #0000;
+  margin-left: 200px;
+}
+
+  #users .uzr.SMT .itarr_SSMT {
+  width: 85px;
+  margin-top: -46px;
+  cursor: pointer;
+  margin-left: -42px;
+}
+
+ 
   #users .uzr.Shbl {
     box-shadow: inset 0 0 0 rgb(0 0 0 / .08), 0 0 2px #000;
     margin-bottom: 3px !important;
@@ -442,6 +520,12 @@ const specialUsers = [
     cls: "Shbl",
     icon: "https://i.postimg.cc/k5X5dp0T/atar-asd.gif"
   },
+  {
+    name: "SMT",
+    deco: "‏هــيــَام",
+    cls: "SMT",
+    icon: "https://i.postimg.cc/13DqkYTh/168141949862121.png"
+     },
   {
     name: "mera",
     deco: "َMeera",
