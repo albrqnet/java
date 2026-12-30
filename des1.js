@@ -142,7 +142,6 @@ $("style").last().append(`
     margin-top: -19px;
     cursor: pointer;
     margin-left: -18px;
-
   }
 
   #users .uzr.ahkh {
