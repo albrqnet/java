@@ -1,3 +1,4 @@
+
 $("style").last().append(`
 
   #users .uzr.Shbltas {
@@ -351,9 +352,13 @@ $("style").last().append(`
 }
 
   #users .uzr.SMT .u-topic {
+  margin-left: 5px;
+  -webkit-background-clip: text;
   -webkit-text-fill-color: #0000;
-  margin-left: 200px;
+  background-image: url(https://i.postimg.cc/fyJxwrcW/1722545373831.gif);
+  background-size: cover;
 }
+
 
   #users .uzr.SMT .itarr_SSMT {
   width: 85px;
